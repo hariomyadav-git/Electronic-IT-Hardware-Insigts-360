@@ -2,6 +2,12 @@
 
 An interactive Power BI business intelligence dashboard covering Finance, Sales, Marketing, Supply Chain, and Executive views for an IT hardware company (values in USD millions).
 
+## Interactive Power BI File
+> Because the `.pbix` file is **213 MB** (above GitHub's 100 MB file limit), it is hosted on Google Drive:
+>
+> **[Download Electronic/IT Hardware — Insight 360 (.pbix)](https://drive.google.com/file/d/1QXAP_zpfFUfbvKosowc0EUc3qTEJFyiV/view?usp=sharing)**
+
+
 ## Repository Structure
 
 ```text
